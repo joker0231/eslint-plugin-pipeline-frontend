@@ -1,0 +1,32 @@
+{
+  "name": "eslint-plugin-pipeline-frontend",
+  "version": "0.1.0",
+  "description": "前端交互规范守卫 — AI开发流水线配置包lint规则",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"TODO: add tests\" && exit 0"
+  },
+  "peerDependencies": {
+    "eslint": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@types/eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "pipeline",
+    "frontend",
+    "interaction-guard"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joker0231/eslint-plugin-pipeline-frontend.git"
+  },
+  "license": "MIT"
+}
